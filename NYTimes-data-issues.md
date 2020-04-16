@@ -9,5 +9,3 @@ It is often the case that county data from one day are revised the next day or e
 This is a problem for chart legibility. If people expect cumulative cases in the chart, but the line appears to dip down and spike up they will be confused.
 
 We could potentially "patch" this issue with a data disclaimer. I think that is what we'll have to do because revisions on this scale are likely not feasible.
-
-## 
